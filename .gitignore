@@ -7,3 +7,4 @@ public/*/
 !public/kit/
 .pausas
 .prevuelo-render.json
+!docs/media/*.mp4
