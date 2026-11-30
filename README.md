@@ -6,11 +6,25 @@ Vertical 3D explainer shorts (1080×1920, 60 fps) made entirely in code. Every o
 
 No Blender, no stock footage, no audio samples. Just code.
 
+## Demo
+
 <p>
-  <img src="docs/img/disquete.jpg" alt="A floppy disk on a wooden floor with an ink timeline reading 1987" width="260">
-  <img src="docs/img/candado.jpg" alt="A laminated padlock in front of a wooden gate" width="260">
-  <img src="docs/img/banco.jpg" alt="A small bench assembled with bolts and washers" width="260">
+  <img src="docs/media/disquete.gif" alt="Animated: a CD and a floppy disk on a wooden floor with an ink timeline and captions" width="200">
+  <img src="docs/media/pluma.gif" alt="Animated: a ballpoint pen being built part by part over notebook paper" width="200">
+  <img src="docs/media/candado.gif" alt="Animated: a laminated padlock assembling itself in front of a wooden gate, then a key turns" width="200">
+  <img src="docs/media/banco.gif" alt="Animated: a small bench assembled with bolts and washers that then spins" width="200">
 </p>
+
+These are silent previews at reduced size. Clips as video (540×960, 60 fps): [disquete.mp4](docs/media/disquete.mp4) · [pluma.mp4](docs/media/pluma.mp4) · [candado.mp4](docs/media/candado.mp4) · [banco.mp4](docs/media/banco.mp4)
+
+**Key ideas**
+
+- **The voice is the clock.** Every animation, caption and sound hangs off a phrase in the voice-over, never off hand-typed seconds. Re-record the voice and everything follows.
+- **Objects are built, not imported.** Models are written in code at real size, from real parts joined by named points (a screw sits in a hole, a washer under its head).
+- **A reviewer catches mistakes before you render.** It walks the scene frame by frame without drawing it, and flags cut-off objects, dead shots, captions out of sync, floating parts and wrong loudness.
+- **Zero external assets.** Floors and paper are painted in code, and music and sound effects are synthesized with numpy.
+
+How it all fits together: [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md).
 
 ## What's inside
 

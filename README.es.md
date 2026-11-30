@@ -6,11 +6,25 @@ Shorts verticales de divulgación en 3D (1080×1920, 60 fps) hechos solo con có
 
 Sin Blender, sin metraje de banco, sin muestras de audio. Todo es código.
 
+## Demo
+
 <p>
-  <img src="docs/img/disquete.jpg" alt="Un disquete sobre un piso de madera con una regla de tinta que marca 1987" width="260">
-  <img src="docs/img/candado.jpg" alt="Un candado laminado delante de un portón de madera" width="260">
-  <img src="docs/img/banco.jpg" alt="Un banquito armado con tornillos y rondanas" width="260">
+  <img src="docs/media/disquete.gif" alt="Animación: un CD y un disquete sobre un piso de madera, con regla de tinta y rótulos" width="200">
+  <img src="docs/media/pluma.gif" alt="Animación: una pluma que se arma pieza por pieza sobre una hoja de cuaderno" width="200">
+  <img src="docs/media/candado.gif" alt="Animación: un candado laminado que se arma solo delante de un portón, y luego gira la llave" width="200">
+  <img src="docs/media/banco.gif" alt="Animación: un banquito que se arma con tornillos y rondanas y luego da una vuelta" width="200">
 </p>
+
+Son vistas previas mudas y a tamaño reducido. Clips en vídeo (540×960, 60 fps): [disquete.mp4](docs/media/disquete.mp4) · [pluma.mp4](docs/media/pluma.mp4) · [candado.mp4](docs/media/candado.mp4) · [banco.mp4](docs/media/banco.mp4)
+
+**Las ideas clave**
+
+- **La voz es el reloj.** Cada animación, rótulo y sonido cuelga de una frase de la voz, nunca de segundos escritos a mano. Si regrabas la voz, todo la sigue.
+- **Los objetos se construyen, no se importan.** Los modelos se escriben en código a tamaño real, con piezas de verdad unidas por puntos con nombre (el tornillo va en su agujero, la rondana bajo la cabeza).
+- **Un revisor caza los errores antes del render.** Recorre la escena fotograma a fotograma sin dibujarla, y marca objetos cortados, tomas muertas, rótulos desfasados, piezas que flotan y volumen mal puesto.
+- **Cero recursos externos.** Pisos y papel se pintan con código, y la música y los efectos se sintetizan con numpy.
+
+Cómo encaja todo: [docs/COMO-FUNCIONA.md](docs/COMO-FUNCIONA.md).
 
 ## Qué trae
 
