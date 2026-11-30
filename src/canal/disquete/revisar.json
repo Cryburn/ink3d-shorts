@@ -1,0 +1,19 @@
+{
+  "nombres": { "Disco": "el CD", "DisqueteObj": "el disquete", "Llavero": "el llavero", "DisqueteChico": "los disquetes chicos (torre o cajita)" },
+  "sujetos": {
+    "gancho": ["Disco", "DisqueteObj"], "ganaba": ["Disco", "DisqueteObj"],
+    "ano85": ["Disco"], "disco_luz": ["Disco"], "quinientos": ["Disco"],
+    "uno_coma": ["DisqueteObj"], "trescientos": ["DisqueteChico"],
+    "truco": ["Disco"], "fabrica": ["Disco"], "no_guardar": ["Disco"], "leerlo": ["Disco"],
+    "cabia_menos": ["DisqueteObj"], "se_borraba": ["DisqueteObj"], "vaciabas": ["DisqueteObj"], "volvias": ["DisqueteObj"],
+    "persiana": ["DisqueteObj"], "magnetico": ["DisqueteObj"], "casete": ["DisqueteObj"],
+    "metias": ["DisqueteObj"], "masticara": ["DisqueteObj"], "archivo": ["DisqueteObj"],
+    "aguanto": ["DisqueteObj"], "tareas": ["DisqueteObj"], "partidas": ["DisqueteObj"], "documento": ["DisqueteObj"],
+    "en_casa": ["Disco"], "caros": ["Disco"],
+    "no_saco": ["DisqueteObj"], "llavero": ["Llavero"], "ano2000": ["Llavero"], "dedo": ["Llavero"],
+    "ocho": ["Llavero"], "cinco": ["Llavero", "DisqueteChico"], "tambien": ["Llavero"],
+    "cajita": ["DisqueteChico"], "llaves": ["Llavero"],
+    "sony": ["Disco", "DisqueteObj", "Llavero"], "ano2011": ["DisqueteObj"],
+    "boton": ["DisqueteObj"], "sigue": ["DisqueteObj"], "pregunta": ["DisqueteObj"]
+  }
+}

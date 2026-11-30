@@ -1,0 +1,32 @@
+{
+  "name": "ink3d-shorts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vertical 3D explainer shorts built entirely in code: ink-outlined models, synthesized sound and an automatic reviewer (Remotion + three.js).",
+  "license": "MIT",
+  "scripts": {
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "review": "node revisar.mjs",
+    "test": "tsx src/canal/kit/juntas.ts && tsx src/canal/kit/camara.prueba.ts"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.530",
+    "@remotion/cli": "4.0.530",
+    "@remotion/google-fonts": "4.0.530",
+    "@remotion/renderer": "4.0.530",
+    "@remotion/three": "4.0.530",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.530",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "@types/three": "0.186.0",
+    "esbuild": "0.28.1",
+    "tsx": "^4.19.0",
+    "typescript": "5.8.2"
+  }
+}
