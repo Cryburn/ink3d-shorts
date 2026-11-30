@@ -25,11 +25,11 @@ Sin Blender, sin metraje de banco, sin muestras de audio. Todo es código.
 | `revisar.mjs` | El revisor. Recorre la escena cada 0,1 s sin renderizar y avisa de objetos cortados por el borde, tomas vacías, piezas que se atraviesan o flotan, rótulos desfasados de la voz, texto debajo de los botones de YouTube y TikTok, volumen y duración. |
 | `src/canal/kit/*.py` | El audio: tiempos de cada palabra, momentos, pausas parejas, empalme de frases, música y efectos sintetizados, mezcla a -14 LUFS. |
 
-Ejemplos (en `src/canal/`): `plantilla` (la plantilla mínima de la guía), `banco` (un banco que se arma solo, mudo), `candadolam` (un candado laminado de 43 piezas, mudo), `disquete` y `pluma` (shorts completos con rótulos y tiempos; salen mudos hasta que les pongas voz).
+Ejemplos (en `src/canal/`): `plantilla` (la plantilla mínima de la guía), `banco` (un banco que se arma solo, mudo), `candadolam` (un candado laminado de 43 piezas, mudo), `disquete` y `pluma` (shorts completos con rótulos y tiempos; salen mudos hasta que les pongas voz). Los ejemplos están tal como se hicieron: `pluma` es anterior a algunas reglas del revisor, así que el revisor todavía le encuentra cosas que arreglar. Es un buen sitio para practicar.
 
 ## Arranque rápido
 
-Hace falta Node 20 o más nuevo. Para el audio, Python 3.10 o más nuevo con `numpy`, `faster-whisper` y `ffmpeg` en el PATH.
+Hace falta Node 20 o más nuevo. Para el audio, Python 3.10 o más nuevo (`pip install -r requirements.txt`) y `ffmpeg` en el PATH.
 
 ```bash
 npm install
@@ -62,6 +62,6 @@ La guía completa, paso a paso, está en [docs/PIPELINE.es.md](docs/PIPELINE.es.
 
 Código: [MIT](LICENSE).
 
-El proyecto usa [Remotion](https://www.remotion.dev), que tiene su propia licencia: gratis para particulares y equipos pequeños, y de pago para empresas más grandes. Revisa [remotion.dev/license](https://www.remotion.dev/license) antes de usarlo con fines comerciales.
+El proyecto usa [Remotion](https://www.remotion.dev), que tiene su propia licencia: gratis para particulares, organizaciones sin ánimo de lucro y empresas de hasta 3 empleados (también para uso comercial); las empresas más grandes necesitan una licencia de pago. Lee [la licencia de Remotion](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md) antes de usarlo en una empresa.
 
 Las fuentes (Archivo Black, IBM Plex Mono) se cargan de Google Fonts con licencia SIL Open Font License.

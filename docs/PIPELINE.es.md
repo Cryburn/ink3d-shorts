@@ -38,7 +38,7 @@ Luego saca los tiempos de cada palabra:
 python src/canal/kit/palabras.py <slug> es     # código de idioma, por defecto "es"
 ```
 
-Esto escribe `src/canal/<slug>/words.json` (`w` palabra, `s` inicio, `e` final, `p` puntuación). Léelo una vez: si Whisper oyó mal una palabra, corrige el texto y deja los tiempos.
+Esto escribe `src/canal/<slug>/words.json` (`w` palabra, `s` inicio, `e` final, `p` puntuación). Si existe `public/<slug>/guion.txt`, las palabras salen escritas como en tu guion (cifras en letra, nombres bien puestos) con los tiempos de Whisper, así que las frases de los momentos se copian tal cual del guion. Sin guion, salen como las oyó Whisper (a veces en cifras, como "1938"), y las frases de los momentos tienen que ir igual.
 
 Herramientas de voz opcionales:
 

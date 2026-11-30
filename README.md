@@ -25,11 +25,11 @@ No Blender, no stock footage, no audio samples. Just code.
 | `revisar.mjs` | The reviewer. Walks the scene every 0.1 s without rendering and reports objects cut by the frame edge, empty shots, parts that pass through each other or float, captions out of sync with the voice, text under the YouTube/TikTok buttons, loudness and length. |
 | `src/canal/kit/*.py` | Audio side: word timings from the voice, cue points, even pauses, phrase splicing, synthesized music and sound effects, mix at -14 LUFS. |
 
-Examples (in `src/canal/`): `plantilla` (the minimal template from the guide), `banco` (a bench that builds itself, silent), `candadolam` (a 43-part laminated padlock, silent), `disquete` and `pluma` (full shorts with captions and timings; they render silent until you add a voice).
+Examples (in `src/canal/`): `plantilla` (the minimal template from the guide), `banco` (a bench that builds itself, silent), `candadolam` (a 43-part laminated padlock, silent), `disquete` and `pluma` (full shorts with captions and timings; they render silent until you add a voice). The examples are kept as they were made: `pluma` predates some of the reviewer's rules, so the reviewer still finds things to fix in it. That's a good place to practice.
 
 ## Quick start
 
-Requirements: Node 20+, and for the audio tools Python 3.10+ with `numpy`, `faster-whisper` and `ffmpeg` on your PATH.
+Requirements: Node 20+, and for the audio tools Python 3.10+ (`pip install -r requirements.txt`) and `ffmpeg` on your PATH.
 
 ```bash
 npm install
@@ -66,6 +66,6 @@ The code, comments and helper names are in Spanish (`pieza`, `tornillo`, `cámar
 
 Code: [MIT](LICENSE).
 
-This project is built on [Remotion](https://www.remotion.dev), which has its own license: free for individuals and small teams, and a paid company license for larger organizations. Check [remotion.dev/license](https://www.remotion.dev/license) before using it commercially.
+This project is built on [Remotion](https://www.remotion.dev), which has its own license: free for individuals, non-profits and companies of up to 3 employees (commercial use included); larger for-profit companies need a company license. Read [Remotion's license](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md) before using it in a company.
 
 Fonts (Archivo Black, IBM Plex Mono) load from Google Fonts under the SIL Open Font License.

@@ -38,7 +38,7 @@ Then get the timing of each word:
 python src/canal/kit/palabras.py <slug> en     # language code, default "es"
 ```
 
-This writes `src/canal/<slug>/words.json` (`w` word, `s` start, `e` end, `p` punctuation). Read it once: if Whisper misheard a word, fix the text and leave the times alone.
+This writes `src/canal/<slug>/words.json` (`w` word, `s` start, `e` end, `p` punctuation). If `public/<slug>/guion.txt` exists, the words are spelled as in your script (numbers in letters, names right) with Whisper's timing, so you can copy cue phrases straight from the script. Without a script, words are spelled the way Whisper heard them (sometimes as digits, like "1938"), and your cue phrases must match that.
 
 Optional voice tools:
 
